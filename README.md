@@ -6,7 +6,7 @@
 
 | Get | What you get | Size |
 | --- | --- | --- |
-| **[The pack](https://github.com/edfornieles/finiboo-pack/archive/refs/heads/main.zip)** | Start here. The guide, an example game, all the moves, all the things, and any Finiboo by name | 85 MB |
+| **[The pack](https://github.com/edfornieles/finiboo-pack/archive/refs/heads/main.zip)** | Start here. The guide, an example game, all the moves, all the things, and any Finiboo by name | 80 MB |
 | **[All 1,038 for Unity, Godot, Unreal and Blender](https://github.com/edfornieles/finiboo-pack/archive/refs/heads/everyone.zip)** | Everybody in 3D, as ordinary GLB files | 1.1 GB |
 | **[All 1,038 for the web](https://github.com/edfornieles/finiboo-pack/archive/refs/heads/everyone-small.zip)** | Everybody in 3D, in small files for three.js | 470 MB |
 
