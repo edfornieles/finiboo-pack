@@ -1,5 +1,11 @@
 # What's new
 
+## Version 4, 2026-12-29
+
+A library of things in 3D, straight from our own games, on the page where you find a Finiboo.
+
+New: 85 things in 3D: food, race cars, stars, trees, prizes and more
+
 ## Version 3, 2026-12-29
 
 All 1,038 Finiboos are at the top of the page. Ask for any of them by name, or find one, turn it round and save it with everyone.html.
