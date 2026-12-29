@@ -1,5 +1,13 @@
 # What's new
 
+## Version 2, 2026-12-29
+
+Everyone on fini.boo: 1,039 pictures and cards, and all of them except Bongo in 3D, in two bigger downloads. Eighteen cards changed rarity to match the website.
+
+New: 1,010 more Finiboos in 3D, as two separate downloads
+
+Changed: 1,039 pictures and cards
+
 ## Version 1, 2026-12-28
 
 The first pack: 28 Finiboos in 3D, 108 moves, 853 pictures and cards, faces, treats, and Snack Rain.
