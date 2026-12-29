@@ -1,5 +1,11 @@
 # What's new
 
+## Version 3, 2026-12-29
+
+All 1,038 Finiboos are at the top of the page. Ask for any of them by name, or find one, turn it round and save it with everyone.html.
+
+New: Every Finiboo by name or number
+
 ## Version 2, 2026-12-29
 
 Everyone on fini.boo: 1,039 pictures and cards, and all of them except Bongo in 3D, in two bigger downloads. Eighteen cards changed rarity to match the website.
